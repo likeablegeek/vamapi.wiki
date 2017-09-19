@@ -1,4 +1,4 @@
-#First steps
+#First steps#
 
 VAMAPI must be installed on the same server as your VAM installation. Typically you will
 install it as a separate site -- for instance a separate virtual host in Apache or Nginx.
@@ -32,7 +32,7 @@ Finally, download the VAMAPI installer ZIP from URL and unzip this in a a direct
 is the VAMAPI installer directory -- and not the final directory where your VAMAPI API
 will be installed and run.
 
-#Installing with the installation script
+#Installing with the installation script#
 
 To install with the installation script, decided where you want to install VAMAPI. The
 installation script will create a child directory in this location and install in that
@@ -51,14 +51,14 @@ directory with the Lumen dependencies required by VAMAPI
 2. Copy the VAMAPI source files from the sources subdirectory in the VAMAPI installer
 directory to the appropriate locations in the myvamapi directory
 
-#Manual installation
+#Manual installation#
 
 To install manually, use the following steps:
 
 1. In the location where you want to create the VAMAPI directory, create a Lumen project
 for your installation. If you want to call this "myvamapi", use this command:
 
-    lumen new myvamapi
+        lumen new myvamapi
 
 2. Copy the VAMAPI source files from the VAMAPI installer directory to your myvamapi Lumen
 project as follows:
@@ -77,4 +77,4 @@ from the source/ directory in the VAMAPI installer directory.
 3. Update and install Lumen and its dependencies using Composer. First, change your
 current directory to the vamapi directory then use this command:
 
-    composer update --no-scripts
+        composer update --no-scripts
