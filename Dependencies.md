@@ -11,7 +11,7 @@ newer versions if they change data structures
 Lumen 5.5. The installation script provided with VAMAPI can install the correct version
 of Lumen.
 
-Lumen 5.5 (and, therefore, this version of VAMAPI) requires:
+	Lumen 5.5 (and, therefore, this version of VAMAPI) requires:
 
 	PHP >= 7.0
 	OpenSSL PHP Extension
