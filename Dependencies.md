@@ -13,10 +13,10 @@ of Lumen.
 
 	Lumen 5.5 (and, therefore, this version of VAMAPI) requires:
 
-	PHP >= 7.0
-	OpenSSL PHP Extension
-	PDO PHP Extension
-	Mbstring PHP Extension
+		PHP >= 7.0
+		OpenSSL PHP Extension
+		PDO PHP Extension
+		Mbstring PHP Extension
 	
 3. A Web Server
 
