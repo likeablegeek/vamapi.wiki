@@ -1,1 +1,4 @@
 - [[About VAMAPI|About]]
+- [[Dependencies|Dependencies]]
+- [[Installation|Installation]]
+- [[Configuration|Configuration]]
