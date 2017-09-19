@@ -1,1 +1,1 @@
-- [[About:About VAMAPI]]
+- [[About|About VAMAPI]]
